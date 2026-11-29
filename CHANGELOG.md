@@ -1,3 +1,7 @@
+## [0.4.1] - 2026-11-29
+
+- Stripe webhooks only update subscriptions that Stripe created. A subscription from another provider, such as an app store or a free pass, is left alone, and a Stripe purchase gets its own subscription beside it.
+
 ## [0.4.0] - 2026-10-23
 
 - Checkout shows the promotion code box, so buyers can redeem a discount. Set `promotion_codes` to false to hide it.
