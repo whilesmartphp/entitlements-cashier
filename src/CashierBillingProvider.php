@@ -310,6 +310,7 @@ class CashierBillingProvider implements BillingProvider
         return $this->subscriptionModel()::query()
             ->where('owner_type', $owner->getMorphClass())
             ->where('owner_id', $owner->getKey())
+            ->whereNotNull('metadata->stripe_subscription_id')
             ->latest('id')->first();
     }
 
